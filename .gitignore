@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+.idea/
+.vscode/
+*.zip
+work/
+*.bbmodel
+!examples/guard.bbmodel
+*.png
+*.log

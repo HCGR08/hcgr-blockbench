@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 312" width="1060" height="312" role="img" aria-labelledby="title desc">
+  <title id="title">HCGR · four-cube guard</title>
+  <desc id="desc">The XY cross section shows the chord segments of a 90-degree guard of radius 12. The oblique projection highlights the three exterior joints in amber.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#dce7e4" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <path fill="#f5f9f8" d="M0 0h1060v312H0z"/>
+  <path fill="url(#grid)" d="M0 0h1060v312H0z"/>
+  <path stroke="#c4d8d4" d="M530 22v268"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-weight="bold" font-size="16" fill="#19453e">
+    <text x="31" y="38">01 / XY</text><text x="560" y="38">02 / 3D</text>
+    <text x="31" y="67" font-weight="normal" fill="#42766c">R 12 · 90°</text>
+    <text x="560" y="67" font-weight="normal" fill="#42766c">4 CUBES · 3 JOINTS</text>
+  </g>
+  <g fill="none" stroke="#709b93" stroke-width="1.25" stroke-dasharray="5 5">
+    <path d="M59.9 158.1L188 30M484.1 158.1L356 30M272 12V246"/>
+    <path d="M59.9 158.1A300 300 0 0 0 484.1 158.1"/>
+    <path d="M153 65A168 168 0 0 0 391 65"/>
+  </g>
+  <g stroke="#154c44" stroke-width="2" stroke-linejoin="round">
+    <path fill="#7cd1c0" d="M59.9 158.1 73.8 137.3 171.1 202.4 157.2 223.2Z"/>
+    <path fill="#40aa9e" d="M157.2 223.2 162.1 198.6 276.9 221.5 272 246Z"/>
+    <path fill="#7cd1c0" d="M272 246 267.1 221.5 381.9 198.6 386.8 223.2Z"/>
+    <path fill="#40aa9e" d="M386.8 223.2 372.9 202.4 470.2 137.3 484.1 158.1Z"/>
+  </g>
+  <g fill="#ffb442" stroke="#9a5404" stroke-width="2">
+    <circle cx="157.2" cy="223.2" r="5"/><circle cx="272" cy="246" r="5"/><circle cx="386.8" cy="223.2" r="5"/>
+  </g>
+  <g font-family="ui-monospace,Consolas,monospace" font-weight="bold" font-size="18" text-anchor="middle" fill="#84490e">
+    <text x="154" y="252">j1</text><text x="272" y="278">j2</text><text x="390" y="252">j3</text>
+  </g>
+  <g transform="translate(0 50)" stroke="#154c44" stroke-width="2" stroke-linejoin="round">
+    <path fill="#24796f" d="M572.4 99 585.2 82.9 674.7 164.2 662 180.3Z M662 180.3 666.4 158.8 772.1 205.2 767.6 226.6Z M767.6 226.6 763.1 203 868.7 207.3 873.2 231Z M873.2 231 860.4 208.8 950 170.4 962.7 192.6Z"/>
+    <path fill="#28776f" d="M962.7 192.6 950 170.4 994.8 113.2 1007.6 135.4Z"/>
+    <path fill="#61c6b6" d="M572.4 99 617.3 41.7 706.8 123 662 180.3Z"/>
+    <path fill="#84dacb" d="M662 180.3 706.8 123 812.4 169.4 767.6 226.6Z"/>
+    <path fill="#a1e5d7" d="M767.6 226.6 812.4 169.4 918 173.7 873.2 231Z"/>
+    <path fill="#bae8dc" d="M873.2 231 918 173.7 1007.6 135.4 962.7 192.6Z"/>
+    <path fill="#318d7f" d="M617.3 41.7 630 25.6 719.6 106.9 706.8 123Z M706.8 123 711.3 101.5 816.9 147.9 812.4 169.4Z M812.4 169.4 807.9 145.7 913.6 150.1 918 173.7Z M918 173.7 905.3 151.5 994.8 113.2 1007.6 135.4Z"/>
+    <path fill="none" stroke="#db8009" stroke-width="4.5" d="M662 180.3 706.8 123M767.6 226.6 812.4 169.4M873.2 231 918 173.7"/>
+  </g>
+</svg>

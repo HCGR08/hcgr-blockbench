@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "guard",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "type": "cube",
+      "name": "guard_1",
+      "uuid": "1830c7c6-2d1d-5845-8d2d-c3d507023d7e",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -33.75
+      ],
+      "from": [
+        -2.341083864193539,
+        -11.769423364838765,
+        -1.5
+      ],
+      "to": [
+        2.341083864193539,
+        -10.769423364838765,
+        1.5
+      ],
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        }
+      }
+    },
+    {
+      "type": "cube",
+      "name": "guard_2",
+      "uuid": "1be9d9d8-c807-5e31-b6a6-731847dc2708",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -11.25
+      ],
+      "from": [
+        -2.341083864193539,
+        -11.769423364838765,
+        -1.5
+      ],
+      "to": [
+        2.341083864193539,
+        -10.769423364838765,
+        1.5
+      ],
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        }
+      }
+    },
+    {
+      "type": "cube",
+      "name": "guard_3",
+      "uuid": "8f38a22f-fff4-5e9d-a9a1-4c69dceb321f",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        11.25
+      ],
+      "from": [
+        -2.341083864193539,
+        -11.769423364838765,
+        -1.5
+      ],
+      "to": [
+        2.341083864193539,
+        -10.769423364838765,
+        1.5
+      ],
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        }
+      }
+    },
+    {
+      "type": "cube",
+      "name": "guard_4",
+      "uuid": "3294fa62-0bc5-5562-9212-d8389d9d4264",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        33.75
+      ],
+      "from": [
+        -2.341083864193539,
+        -11.769423364838765,
+        -1.5
+      ],
+      "to": [
+        2.341083864193539,
+        -10.769423364838765,
+        1.5
+      ],
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": false
+        }
+      }
+    }
+  ],
+  "outliner": [
+    "1830c7c6-2d1d-5845-8d2d-c3d507023d7e",
+    "1be9d9d8-c807-5e31-b6a6-731847dc2708",
+    "8f38a22f-fff4-5e9d-a9a1-4c69dceb321f",
+    "3294fa62-0bc5-5562-9212-d8389d9d4264"
+  ],
+  "textures": [],
+  "animations": []
+}

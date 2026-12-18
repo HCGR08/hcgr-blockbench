@@ -1,0 +1,4 @@
+interface:
+  display_name: "HCGR 方铸 · Blockbench"
+  short_description: "在 Blockbench 里做纯方块造型、物品原生绘画与接缝验收"
+  default_prompt: "用 $hcgr-blockbench 按参考制作可编辑的纯 Cube 护臂，保留原件，检查接缝、逐面 UV 和实机验证范围。"
