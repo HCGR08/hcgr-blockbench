@@ -10,4 +10,5 @@ work/
 *.bbmodel
 !examples/guard.bbmodel
 *.png
+!examples/jade-gauntlet.png
 *.log

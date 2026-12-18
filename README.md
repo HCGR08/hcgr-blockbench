@@ -2,9 +2,13 @@
 
 一个中文 Codex Skill，把 **纯 Cube 造型**和 **Minecraft 物品原生绘画**放在同一套工作流程里。可以从参考图搭灰模，也可以限定「只修接缝」或「只改纹理」，把改动前后的差异留给你检查。
 
-![四段弧形护板的正截面和斜投影，橙色标记三条待验的共边](examples/guard.svg)
+## 成品案例 · 青金拳铠
 
-上图是仓库里 [4 块护板](examples/guard.bbmodel) 的几何示意，橙色对应[接缝清单](examples/joints.json)中的三条外沿。外沿接得上，内角仍可能搭接。这也是为什么要分别检查端点和实际画面。
+<p align="center">
+  <a href="examples/jade-gauntlet.png"><img src="examples/jade-gauntlet.png" width="680" alt="青金拳铠九视图：手背的金色双角与青玉镶嵌、掌面束带、分节指铠和腕口"></a>
+</p>
+
+手背的金色双角围住青玉，侧面能看清角饰与护板之间的间隙。对照第二排的拳锋和腕口，可以看出指节的分段与护腕的厚度。[查看九视图原图](examples/jade-gauntlet.png) · [物品制作流程](references/item.md)
 
 ## 先试一下
 
@@ -23,6 +27,12 @@ python scripts/review.py examples/guard.bbmodel --max-cubes 4 --joints examples/
 > 用 $hcgr-blockbench 参照侧视图做一个分段的弧形护手。外沿连续，内侧留出握柄空间，限定 7 块，交付可编辑草模和接头误差。
 
 > 用 $hcgr-blockbench 给这副拳铠全展开并重绘到一张 128×128 图集。左右手独立，保留原件，不能改方块、组树、轴心或手持角度。
+
+## 可编辑示例 · 弧形护板
+
+![四段弧形护板的正截面和斜投影，橙色标记三条待验的共边](examples/guard.svg)
+
+上图是仓库里 [4 块护板](examples/guard.bbmodel) 的几何示意，橙色对应[接缝清单](examples/joints.json)中的三条外沿。外沿接得上，内角仍可能搭接。这也是为什么要分别检查端点和实际画面。
 
 ## 能做什么
 
@@ -53,4 +63,6 @@ python scripts/review.py after.bbmodel --baseline before.bbmodel --unique-uv --p
 
 ## 许可与协作
 
-本仓库的原创指令、脚本、测试和护板示例按 [MIT](LICENSE) 开源。可单独使用；也可与本机合法安装的 `blockbench-cube-modeling`、`minecraft-modeling-item` [分工协作](references/companions.md)。仓库不分发这两个项目的代码、文档、示例或插件，不改变其原有许可。项目与 Blockbench、Minecraft 官方无隶属关系。
+本仓库的原创指令、脚本、测试和护板示例按 [MIT](LICENSE) 开源。青金拳铠九视图仅作案例展示，图片版权归原作者所有，不在 MIT 许可范围内。仓库不包含拳铠模型或贴图源文件。
+
+本技能可单独使用，也可与本机合法安装的 `blockbench-cube-modeling`、`minecraft-modeling-item` [分工协作](references/companions.md)。仓库不分发这两个项目的代码、文档、示例或插件，不改变其原有许可。项目与 Blockbench、Minecraft 官方无隶属关系。
